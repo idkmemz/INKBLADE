@@ -1,0 +1,24 @@
+# Build artifacts
+build/
+out/
+*.o
+*.obj
+*.res
+*.pdb
+*.ilk
+*.log
+
+# IDE / OS temporary files
+.DS_Store
+Thumbs.db
+*.user
+*.suo
+.cache/
+.vs/
+
+# Runtime save data
+save.dat
+
+# Note: Inkblade.exe is intentionally kept trackable so anyone can download and play,
+# or uncomment the line below to exclude compiled binaries from version control:
+# *.exe

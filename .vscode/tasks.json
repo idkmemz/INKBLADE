@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Inkblade",
+      "type": "shell",
+      "command": "cmd",
+      "args": ["/c", "build.bat"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$msCompile"]
+    },
+    {
+      "label": "Build & Run Inkblade",
+      "type": "shell",
+      "command": "cmd",
+      "args": ["/c", "build.bat && Inkblade.exe"],
+      "group": "test",
+      "dependsOn": "Build Inkblade"
+    }
+  ]
+}
